@@ -1,0 +1,3 @@
+Update an activity
+
+From the homepage, the user can click the update link on the activity of their choice. The page will be changed over to the update activity page, were similar to the create activity page, all of the fields will be filled. To edit and change the activity you can just choose the field you want to update and change it and then save. From this page, you are able to change the username associated with the activity, the activity performed, duration and date. You can choose to edit any number of the fields as often as you would like. The updated activity will be displayed on the homepage.
